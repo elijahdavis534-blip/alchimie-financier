@@ -1,0 +1,14 @@
+# Dependencies (DO NOT UPLOAD THESE)
+node_modules/
+.pnpm-store/
+
+# Build outputs (Vercel creates these)
+dist/
+build/
+
+# Environment variables (Keep private)
+.env
+
+# OS system files
+.DS_Store
+Thumbs.db
